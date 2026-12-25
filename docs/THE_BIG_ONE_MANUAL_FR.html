@@ -4,7 +4,7 @@
   <meta http-equiv="X-UA-Compatible" content="IE=edge">
   <meta name="viewport" content="width=device-width, initial-scale=1"><!-- Begin Jekyll SEO tag v2.8.0 -->
 <title>THE_BIG_ONE | CIYLab</title>
-<meta name="generator" content="Jekyll v4.3.2" />
+<meta name="generator" content="Jekyll v4.3.4" />
 <meta property="og:title" content="THE_BIG_ONE" />
 <meta name="author" content="Pierrick MEIGNEN" />
 <meta property="og:locale" content="fr_FR" />
@@ -48,6 +48,20 @@
 
 <h2 id="présentation">PRÉSENTATION</h2>
 <p>Ce code permet de gérer un module qui possède des entrées et des sorties MIDI/CV/GATE. Les entrées et les sorties sont associées par des algorithmes. Une configuration est constituée de 8 modules à choisir dans la liste qui suit. Il est possible de sauvegarder 8 configurations.</p>
+
+<p>Le module est proposé en deux versions suivant la disponibilté du micro-contrôleur :</p>
+
+<ul>
+  <li>Arduino nano R4 Renesas</li>
+  <li>BluePill STM32</li>
+</ul>
+
+<p>La différence essentielle est la longuer maximum des séquences qu’on peut enregistrer :</p>
+
+<ul>
+  <li>25 séquences de 4 mesures pour la carte Nano</li>
+  <li>25 séquences de 16 mesures pour la carte BluePill</li>
+</ul>
 
 <h2 id="mode-demploi">MODE D’EMPLOI</h2>
 <p>À la mise sous tension les leds s’allument à tour de rôle pendant que l’écran affiche pendant quelques secondes un message d’information suivi du numéro de version :</p>
@@ -235,7 +249,7 @@
 
 <h2 id="loop">LOOP</h2>
 
-<p>C’est un séquenceur pas à pas ou temps réel jusqu’à 4 mesures par séquence. Il est possible de suavegarder 25 séquences.</p>
+<p>C’est un séquenceur pas à pas ou temps réel jusqu’à 4 mesures par séquence (16 mesures sur l’eeprom du STM32). Il est possible de sauvegarder 25 séquences.</p>
 
 <div class="language-plaintext highlighter-rouge"><div class="highlight"><pre class="highlight"><code>&gt;LENGTH  GATE
  MODE
