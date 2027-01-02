@@ -47,7 +47,7 @@
     <p><img src="assets/images/NUNCHUCK_menus.png" alt="Paramètres" /></p>
 
 <h2 id="présentation">PRÉSENTATION</h2>
-<p>Le module utilise la Nunchuck Wii pour des sorties MINI, CV et Gate.</p>
+<p>Le module utilise la Nunchuck Wii pour des sorties MIDI/CV et Gate.</p>
 
 <h2 id="mode-demploi">MODE D’EMPLOI</h2>
 <p>À la mise sous tension l’écran affiche pendant quelques secondes un message d’information suivi du numéro de version :</p>
@@ -67,42 +67,59 @@ by CIYLab vx.y.z
 
 <p><strong>Paramètres des gates</strong> :</p>
 
-<p>Pour le bouton C (supérieur) :</p>
+<p>Pour les bouton C (supérieur) et Z (inférieur) :</p>
 
 <ul>
   <li>le canal MIDI de sortie</li>
   <li>le pitch de la note envoyée</li>
 </ul>
 
-<p>La pression ouvre le gate 1.</p>
-
-<p>Pour le bouton Z (inférieur) :</p>
-
-<ul>
-  <li>le canal MIDI de sortie</li>
-  <li>le pitch de la note envoyée</li>
-</ul>
-
-<p>La pression ouvre le gate 2.</p>
+<p>La pression ouvre le gate correspondant.</p>
 
 <p>La <strong>LED</strong> s’allume lorsqu’un gate est ouvert.</p>
 
-<p><strong>Paramètres des CVs</strong> :</p>
+<p><strong>Paramètres des CV</strong> :</p>
+
+<p>On peut choisir la source (joystick X, joystick Y, roll, pitch)</p>
+
+<p><strong>Paramètres des CC</strong> :</p>
+
+<p>Pour les actions :</p>
+
+<ul>
+  <li>le joystick X (gauche/droite)</li>
+  <li>le joystick Y (avant/arrière)</li>
+  <li>rool (roulis gauche/droite)</li>
+  <li>pitch (tangage avant/arrière)</li>
+</ul>
+
+<p>On peut définir :</p>
 
 <ul>
   <li>le canal MIDI de sortie</li>
   <li>le numéro de CC (control change)</li>
-  <li>la source (joystick X, Y ou roll, pitch)</li>
 </ul>
 
 <p><strong>Reboot</strong> : une pression longue sur l’encodeur redémarre le module.</p>
+
+<p><strong>Remarques</strong>:</p>
+
+<ul>
+  <li>roll correspond à joystick X, et pitch correspond à joystick Y</li>
+  <li>la valeur NONE désactive la sortie correspondante</li>
+</ul>
 
 <h2 id="données-techniques">DONNÉES TECHNIQUES</h2>
 
 <p><strong>Alimentation</strong> :</p>
 
 <ul>
-  <li>Bus Eurorack : 5v, ?? mA</li>
+  <li>Bus Eurorack : 5v
+    <ul>
+      <li>sans manette : 27 mA</li>
+      <li>avec manette : 31 mA</li>
+    </ul>
+  </li>
 </ul>
 
 <p><strong>Carte</strong> :
@@ -118,9 +135,15 @@ STM32 BluePill</p>
 <p><strong>Librairies</strong> :</p>
 
 <ul>
-  <li>MIDI Library            5.0.2</li>
+  <li>MIDI Library 5.0.2</li>
   <li>Versatile_RotaryEncoder 1.3.1</li>
   <li>WiiChuck 0.4.1</li>
+  <li>Wire 1.0.0</li>
+  <li>SrcWrapper 1.0.1</li>
+  <li>USBDevice 1.0.0</li>
+  <li>U8g2 2.36.19</li>
+  <li>EEPROM 2.0.1</li>
+  <li>SPI 1.1.0</li>
 </ul>
 
 <p><strong>Plateforme</strong> :</p>
